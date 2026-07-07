@@ -176,7 +176,7 @@ Heart-Disease-Prediction/
 
 ## 👨‍💻 Author
 
-**Your Name**
+Anuska Biswas
 
 ---
 
